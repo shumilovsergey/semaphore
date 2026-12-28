@@ -11,7 +11,7 @@ server_roles:
 #---vars
 
 autossh_tunnels:
-  - {name: studio, type: R, listen_port: 22222, dest_host: 10.10.30.153, dest_port: 22222, ssh_host: 45.131.41.34}
+  - {name: studio, type: R, listen_port: 22222, dest_host: 10.10.30.153, dest_port: 22, ssh_host: 45.131.41.34}
 
 
 # -- grafana ------------------------
